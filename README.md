@@ -138,7 +138,7 @@ The [API documentation](https://irradiapy.readthedocs.io/en/latest/) describes t
 
 ## Scientific use
 
-This package should be cites as:
+This package should be cited as:
 > A.-C. Gutiérrez-Camacho et al., “Towards a standardised methodology of radiation damage defect distributions for microstructure evolution models”, [*Scientific Reports* 15, 20596 (2025)](https://doi.org/10.1038/s41598-025-05661-2).
 
 It has been used in the following works:
