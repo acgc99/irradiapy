@@ -27,10 +27,6 @@ Use a dedicated Wine prefix for SRIM:
 export SRIM_DIR="$HOME/Programs/SRIM2013"
 export WINEPREFIX="$HOME/.wine-srim2013"
 ```
-Do **not** set `WINEARCH=win32` on modern Wine builds that use WoW64 mode. If it was set previously, unset it:
-```bash
-unset WINEARCH
-```
 Create the SRIM directory:
 ```bash
 mkdir -p "$SRIM_DIR"
