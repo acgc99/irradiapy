@@ -13,7 +13,7 @@ Enable 32-bit package support and install Wine:
 ```bash
 sudo dpkg --add-architecture i386
 sudo apt update
-sudo apt install --install-recommends wine wine32 wine64 winetricks xdotool cabextract wget
+sudo apt install --install-recommends wine wine32 wine64 winetricks xdotool cabextract unzip
 ```
 Check that Wine is available:
 ```bash
@@ -67,34 +67,15 @@ wineboot --init
 
 ## 3 Download SRIM 2013
 
-Download the SRIM 2013 installer/extractor into the target directory:
-```bash
-cd "$SRIM_DIR"
-
-wget -O SRIM-2013-Std.exe "http://www.srim.org/SRIM/SRIM-2013-Std.e"
-```
-The file is downloaded from SRIM with a non-standard `.e` extension, but it is a Windows executable. Saving it as `.exe` allows Wine to run it normally.
+Open the [official SRIM download page](http://www.srim.org/SRIM/SRIMLEGL.htm), review the download conditions, and select SRIM-2013 (Standard). Save `SRIM-2013-Std.zip` in `$SRIM_DIR`.
 
 ## 4 Extract/install SRIM
 
-Run the SRIM installer/extractor:
+Extract the ZIP archive:
 ```bash
 cd "$SRIM_DIR"
-wine SRIM-2013-Std.exe
-```
-When the extractor asks where to place the SRIM files, choose:
-```text
-$HOME/Programs/SRIM2013/
-```
-After extraction, the directory should contain files such as:
-```text
-TRIM.exe
-SRIM.exe
-SRIM-Setup/
-```
-Check this with:
-```bash
-ls "$SRIM_DIR"
+unzip SRIM-2013-Std.zip
+rm SRIM-2013-Std.zip
 ```
 
 ## 5 Install the old Windows run-time files required by SRIM
@@ -172,4 +153,3 @@ or:
 cd "$SRIM_DIR"
 wine TRIM.exe
 ```
-
